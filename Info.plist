@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>ScanSnapper</string>
+	<key>CFBundleExecutable</key>
+	<string>Scanner</string>
+	<key>CFBundleIconFile</key>
+	<string>Scanner.icns</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.yannick.ix500scan</string>
+	<key>CFBundleName</key>
+	<string>ScanSnapper</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>3.0</string>
+	<key>CFBundleVersion</key>
+	<string>16</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Find and scan from your ScanSnap iX500 over your local Wi-Fi network.</string>
+</dict>
+</plist>
