@@ -11,10 +11,6 @@ ScanSnapper is a native Mac app for the Fujitsu ScanSnap iX500. [Download the DM
 
 ## Screenshots
 
-**Light mode · Reviewing a repair invoice**
-
 ![ScanSnapper showing a sample bicycle repair invoice and scan settings](screenshots/library.png)
-
-**Dark mode · Combining batches into one PDF**
 
 ![Previewing a sample roof repair notice in dark mode with duplex scanning and blank-page removal enabled](screenshots/batch.png)
