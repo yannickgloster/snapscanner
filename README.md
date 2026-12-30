@@ -9,6 +9,6 @@ ScanSnapper is a native Mac app for the Fujitsu ScanSnap iX500. [Download the DM
 - Save searchable PDFs with on-device OCR or export individual JPG and PNG files.
 - Preview scans, rotate PDF pages, and find previous documents by filename.
 
-![ScanSnapper showing a sample trail survey and scan settings](screenshots/library.png)
+![ScanSnapper showing a sample bicycle repair invoice and scan settings](screenshots/library.png)
 
-![Combining documents in dark mode with duplex scanning and blank-page removal enabled](screenshots/batch.png)
+![Previewing a sample roof repair notice in dark mode with duplex scanning and blank-page removal enabled](screenshots/batch.png)
